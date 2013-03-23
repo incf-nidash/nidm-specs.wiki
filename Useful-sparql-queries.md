@@ -15,3 +15,18 @@ WHERE {
 ORDER BY ?namedgraph
 ```
 
+2. Browse distinct properties
+
+```
+SELECT DISTINCT ?property
+WHERE { [] ?property [] }
+ORDER BY ?property
+```
+
+3. Browse distinct classes
+
+```
+SELECT DISTINCT ?class
+WHERE { [] a ?class }
+ORDER BY ?class
+```
