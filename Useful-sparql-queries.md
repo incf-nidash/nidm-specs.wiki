@@ -23,6 +23,8 @@ WHERE { [] ?property [] }
 ORDER BY ?property
 ```
 
+Note: brackets denote a [syntax for blank nodes](http://www.w3.org/TR/rdf-sparql-query/#QSynBlankNodes)
+
 3. Browse distinct classes
 
 ```
