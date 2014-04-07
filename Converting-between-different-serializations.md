@@ -8,7 +8,7 @@ As we use PROV-N as the base syntax for modeling NI-DM documents, one of the fir
 
 - [provconvert](http://openprovenance.org/java/maven-releases/org/openprovenance/prov/toolbox/) java utility
 
-### We Service approach
+### Web Service approach
 
 - using cURL (note: the file path must have the `@` symbol as a prefix)
 
