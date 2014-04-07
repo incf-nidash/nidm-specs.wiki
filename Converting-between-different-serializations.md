@@ -2,7 +2,7 @@ As we use PROV-N as the base syntax for modeling NI-DM documents, one of the fir
 
 ### Web App Approach
 
--[ProvTranslator](https://provenance.ecs.soton.ac.uk/validator/view/translator.html)
+- [ProvTranslator](https://provenance.ecs.soton.ac.uk/validator/view/translator.html)
 
 ### Command line
 
