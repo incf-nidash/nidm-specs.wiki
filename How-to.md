@@ -20,5 +20,5 @@ The database is accessible on http://192.168.33.10:8890/ with the SPARQL endpoin
 
 ## How to upload RDF data into Virtuoso
 One way is explained very well on https://github.com/ni-/ni-dm/wiki/Working-with-Virtuoso-ISQL. Another way is as follows (using isql-vt interface):<br />
-SQL> SPARQL LOAD <file:///fullpath-to-rdf-file.ttl> INTO <http://example-graph.org>;<br />
+<pre>SQL> SPARQL LOAD <file:///fullpath-to-rdf-file.ttl> INTO <http://example-graph.org>;</pre><br />
 Note that fullpath is relative to Virtuoso web root directory e.g. /var/lib/virtuoso-opensource-6.1/vsp. So you need to create a directory e.g. /var/lib/virtuoso-opensource-6.1/vsp/data and have your turtle rdf files there.
