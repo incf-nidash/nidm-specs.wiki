@@ -7,7 +7,9 @@
 % vagrant plugin install vagrant-berkshelf --plugin-version=2.0.1
 % vagrant init hashicorp/precise32
 % vagrant up
+```
 This installs a fully functional VirtualBox running Ubuntu 12.04 LTS 32-bit. You can SSH into the machine by typing "vagrant ssh" and pause the machine by typing "vagrant halt" on the commandline
+```
 % vagrant ssh
 ```
 
@@ -15,8 +17,9 @@ This installs a fully functional VirtualBox running Ubuntu 12.04 LTS 32-bit. You
 ```
 % sudo apt-get update
 % sudo apt-get install virtuoso-opensource
-The database is accessible on http://192.168.33.10:8890/ with the SPARQL endpoint http://192.168.33.10:8890/sparql/ . You can explore further http://192.168.33.10:8890/conductor/ by logging in as dba/dba. It also installs iqsql commandline interface. You can run it by typing "isql-vt".
 ```
+The database is accessible on http://192.168.33.10:8890/ with the SPARQL endpoint http://192.168.33.10:8890/sparql/ . You can explore further http://192.168.33.10:8890/conductor/ by logging in as dba/dba. It also installs iqsql commandline interface. You can run it by typing "isql-vt".
+
 
 ### Example session and trouble shooting
 
