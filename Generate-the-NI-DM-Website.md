@@ -1,0 +1,72 @@
+## Overview
+
+The [NI-DM Website](http://nidm.nidash.org/) uses [Pelican](http://docs.getpelican.com), a static site generator, to manage blog posts and specification documents. This document provides a tutorial for updating the Website.
+
+## Dependencies
+
+```
+# python libraries
+pip install pelican
+pip install markdown
+pip install fabric
+pip install ghp-import
+
+# themes from github
+git clone https://github.com/getpelican/pelican-themes.git
+cd pelican-themes
+git submodule update --recursive
+
+# install pelican-bootstrap3 theme
+pelican-themes -i /path/to/pelican-themes/pelican-bootstrap3
+```
+
+## Build the static site
+
+- The NI-DM site source code is located in the "source" branch of the ni-dm repo
+- We use [fabric](http://www.fabfile.org/) to build the site, which is like `make`
+- fabfile.py shows all the commands that are run
+- The generated site is automatically imported into the `gh-pages` branch using `fab publish`
+- For local development you can use `fab serve`, which will generate the site and open localhost in a browser
+```
+cd /path/to/ni-dm
+git checkout source
+fab serve
+# check if everything is as expected
+fab publish
+# go check nidm.nidash.org
+```
+
+## Folder structure
+
+- Static pages are located in ./content/pages
+- specs and images are automatically checked out from the master branch and moved over to ./content/specs
+
+```
+├── content
+│   ├── extra
+│   │   └── CNAME
+│   ├── pages
+│   │   ├── home.md
+│   │   └── specs.md
+│   └── specs
+│       ├── ExperimentHierarchy_OM_NIDM_Spec.html
+│       ├── FSL_Results_OM_NIDM_Spec.html
+│       ├── Figure_1.png
+│       ├── NI-R DM_Inference.png
+│       ├── NI-R DM_Model fitting.png
+│       ├── NI-R_Domain overview.png
+│       ├── NI-Results Overview.png
+│       ├── NIDM overview.png
+│       ├── NIDM_Spec.html
+│       ├── Results_NIDM_Spec.html
+│       ├── SPM_Results_OM_NIDM_Spec.html
+│       └── stylesheet
+│           ├── W3C-WD.css
+│           ├── logo-NIDM-WD.png
+│           ├── logo-NIDM-WD.psd
+│           ├── logo-WD.gif
+│           ├── nidm-text.png
+│           ├── nidm-text.psd
+│           ├── nidm-w3c-unofficial.css
+│           └── respec-w3c-common.js
+```
