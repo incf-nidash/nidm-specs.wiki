@@ -29,7 +29,19 @@ pelican-themes -i /path/to/pelican-themes/pelican-bootstrap3
 - For local development you can use `fab serve`, which will generate the site and open localhost in a browser
 ```
 cd /path/to/ni-dm
+```
+
+If you do not have a source branch locally (e.g. the first time you generate the website) use:
+```
+git checkout -b source upstream/source
+```
+otherwise:
+```
 git checkout source
+```
+
+and then
+```
 fab serve
 # check if everything is as expected
 fab publish
