@@ -1,4 +1,4 @@
-As we use PROV-N as the base syntax for modeling NI-DM documents, one of the first things you may be interested in doing is converting between the different document types. This can be accomplished using one of several approaches:
+As we use PROV-N as the base syntax for modeling NIDM documents, one of the first things you may be interested in doing is converting between the different document types. This can be accomplished using one of several approaches:
 
 ### Web App Approach
 
