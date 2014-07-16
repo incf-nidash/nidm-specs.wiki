@@ -1,6 +1,6 @@
 ## Overview
 
-The [NI-DM Website](http://nidm.nidash.org/) uses [Pelican](http://docs.getpelican.com), a static site generator, to manage blog posts and specification documents. This document provides a tutorial for updating the Website.
+The [NIDM Website](http://nidm.nidash.org/) uses [Pelican](http://docs.getpelican.com), a static site generator, to manage blog posts and specification documents. This document provides a tutorial for updating the Website.
 
 ## Dependencies
 
@@ -22,13 +22,13 @@ pelican-themes -i /path/to/pelican-themes/pelican-bootstrap3
 
 ## Build the static site
 
-- The NI-DM site source code is located in the "source" branch of the ni-dm repo
+- The NIDM site source code is located in the "source" branch of the nidm repo
 - We use [fabric](http://www.fabfile.org/) to build the site, which is like `make`
 - fabfile.py shows all the commands that are run
 - The generated site is automatically imported into the `gh-pages` branch using `fab publish`
 - For local development you can use `fab serve`, which will generate the site and open localhost in a browser
 ```
-cd /path/to/ni-dm
+cd /path/to/nidm
 ```
 
 If you do not have a source branch locally (e.g. the first time you generate the website) use:
