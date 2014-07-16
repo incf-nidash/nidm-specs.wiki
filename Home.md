@@ -1,1 +1,1 @@
-Welcome to the ni-dm wiki!
+Welcome to the NIDM wiki!
