@@ -31,6 +31,7 @@ pelican-themes -i /path/to/pelican-themes/pelican-bootstrap3
 cd /path/to/nidm
 ```
 
+<!-- commented as website is now located in nidm/doc
 If you do not have a source branch locally (e.g. the first time you generate the website) use:
 ```
 git checkout -b source upstream/source
@@ -39,7 +40,12 @@ otherwise:
 ```
 git checkout source
 ```
+-->
 
+```
+git checkout master
+cd nidm/doc
+```
 and then
 ```
 fab serve
