@@ -44,7 +44,7 @@ git checkout source
 
 ```
 git checkout master
-cd nidm/doc
+cd doc
 ```
 and then
 ```
