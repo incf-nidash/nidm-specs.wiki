@@ -51,7 +51,7 @@ and then
 fab serve
 # check if everything is as expected
 fab publish
-# go check nidm.nidash.org
+# go check htpp://nidm.nidash.org
 ```
 
 ## Folder structure
