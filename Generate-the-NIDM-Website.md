@@ -47,12 +47,12 @@ git checkout master
 cd doc
 ```
 and then
-```
+<pre>
 fab serve
 # check if everything is as expected
 fab publish
-# go check htpp://nidm.nidash.org
-```
+# go check <a href="http://nidm.nidash.org">nidm.nidash.org</a>
+</pre>
 
 ## Folder structure
 
