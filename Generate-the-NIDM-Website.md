@@ -8,16 +8,25 @@ The [NIDM Website](http://nidm.nidash.org/) uses [Pelican](http://docs.getpelica
 # python libraries
 pip install pelican
 pip install markdown
-pip install fabric
+pip install "jinja2>=2.10"
+pip install "fabric>=2.1.3"
 pip install ghp-import
+pip install python-gettext
+
+# plugins from github
+cd doc
+git clone https://github.com/getpelican/pelican-plugins.git pelican-plugins
 
 # themes from github
+cd doc
 git clone https://github.com/getpelican/pelican-themes.git
 cd pelican-themes
 git submodule update --recursive
+cd ../..
 
 # install pelican-bootstrap3 theme
 pelican-themes -i /path/to/pelican-themes/pelican-bootstrap3
+
 ```
 
 ## Build the static site
@@ -48,11 +57,17 @@ cd doc
 ```
 and then
 <pre>
-fab serve
+fab -H 127.0.0.1 serve
 # check if everything is as expected
 fab publish
 # go check <a href="http://nidm.nidash.org">nidm.nidash.org</a>
 </pre>
+
+When using a conda environment, you will have to specify its name to the `fab serve` command as follows:
+```
+fab -H 127.0.0.1 serve --ve=PATH_TO_CONDA/envs/ENV_NAME/bin/ --envname=ENV_NAME
+```
+where `ENV_NAME` is the name of the environement and `PATH_TO_CONDA` the path to anaconda (can be obtained with `which activate`). 
 
 ## Folder structure
 
