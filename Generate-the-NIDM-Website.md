@@ -59,13 +59,16 @@ and then
 <pre>
 fab -H 127.0.0.1 serve
 # check if everything is as expected
-fab publish
+fab -H 127.0.0.1 publish
+
 # go check <a href="http://nidm.nidash.org">nidm.nidash.org</a>
 </pre>
 
-When using a conda environment, you will have to specify its name to the `fab serve` command as follows:
+When using a conda environment, you will have to specify the full path to pelican and to ghg-import:
 ```
-fab -H 127.0.0.1 serve --ve=PATH_TO_CONDA/envs/ENV_NAME/bin/ --envname=ENV_NAME
+fab -H 127.0.0.1 serve --fpp=/PATH_TO_PELICAN/
+fab -H 127.0.0.1 publish --fpp=/PATH_TO_PELICAN/ --ghpp=/PATH_TO_GHG_IMPORT/
+
 ```
 where `ENV_NAME` is the name of the environement and `PATH_TO_CONDA` the path to anaconda (can be obtained with `which activate`). 
 
